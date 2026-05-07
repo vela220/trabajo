@@ -1,6 +1,6 @@
 import flet as ft
-from controllers.UserController import AuthController
-from controllers.TareasController import TareaController
+from controllers.UsersController import AuthController
+from controllers.TareasController import TareasController
 from views.LoginView import LoginView
 from views.dashboardView import DashboardView
 
@@ -11,7 +11,7 @@ def start(page: ft.Page):
     page.window_height = 700
     
     auth_ctrl = AuthController()
-    task_ctrl = TareaController()
+    task_ctrl = TareasController()
     
     def route_change(e):
         page.views.clear()

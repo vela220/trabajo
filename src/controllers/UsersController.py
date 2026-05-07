@@ -1,5 +1,5 @@
-from models.UserModel import UsuarioModel
-from models.schemasModel import UsuarioSchema
+from models.UsersModel import UsuarioModel
+from models.SchemasModel import UsuarioSchema
 from pydantic import ValidationError
 
 class AuthController:
@@ -36,5 +36,5 @@ class AuthController:
                 return None, "Credenciales incorrectas"
 
         except Exception as e:
-            print("ERROR EN LOGIN:", e)  # 👈 ESTO ES CLAVE
+            print("ERROR EN LOGIN:", e)  
             return None, str(e)

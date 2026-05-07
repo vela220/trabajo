@@ -29,7 +29,7 @@ def DashboardView(page, tarea_controller):
         if success:
             txt_titulo.value = ""
             refresh()
-            #ignorar esta parte es de ia
+            
     try:   
         tareas_db = tarea_controller.obtener_lista(user['id_usuario'])
         for t in tareas_db:
@@ -38,7 +38,7 @@ def DashboardView(page, tarea_controller):
                     content=ft.Container(
                         content=ft.ListTile(
                             title=ft.Text(t['titulo'], weight="bold"),
-                            subtitle=ft.Text(t['descripcion'] if t['descripcion'] else "Sin descripción")
+                            subtitle=ft.Text(t['descripcion'] if t['descripcion'] else "no hay descripción")
                         ), padding=10
                     )
                 )
@@ -57,7 +57,7 @@ def DashboardView(page, tarea_controller):
             ft.Column([
                 ft.Row([txt_titulo, ft.FloatingActionButton(icon=ft.Icons.ADD, on_click=add_task)]),
                 ft.Divider(),
-                ft.Text("Mis tareas pendientes", size=20, weight="bold"),
+                ft.Text("Tareas pendientes", size=20, weight="bold"),
                 lista_tareas
             ], expand=True)
         ])

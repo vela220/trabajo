@@ -1,8 +1,8 @@
-from models.TareaModel import TareaModel
+from models.TareasModel import TareasModel
 
-class TareaController:
+class TareasController:
     def __init__(self):
-        self.model = TareaModel()
+        self.model = TareasModel()
             
     def obtener_lista(self, id_usuario):
         return self.model.listar_por_usuario(id_usuario)

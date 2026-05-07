@@ -1,6 +1,6 @@
 from .databaseModel import Database
 
-class TareaModel:
+class TareasModel:
     def __init__(self):
         self.db=Database()
         
